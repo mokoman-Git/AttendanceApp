@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/attendance_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+jpa:
+
+  # ddl-autoはアプリケーション起動時にDBのテーブルを自動的に作成/更新/削除する設定
+  # createやupdateはテーブルが更新される危険があるので、基本的にはvalidateを設定してEntityと実テーブルに差異がないか確認する設定にしておく
+  hibernate:
+    ddl-auto: validate
+  show-sql: true
+  properties:
+    hibernate:
+      format_sql: true

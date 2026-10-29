@@ -1,4 +1,4 @@
-package com.github.mokoman_Git.Attendance;
+package com.github.mokoman_Git.attendance;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.github.mokoman_Git.Attendance;
+package com.github.mokoman_Git.attendance;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
